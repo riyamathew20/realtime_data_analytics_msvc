@@ -1,0 +1,6 @@
+fastapi[standard]
+confluent-kafka
+minio
+pandas
+pyarrow
+boto3

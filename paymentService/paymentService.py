@@ -26,7 +26,7 @@ def generate_payment_event(order_event):
         "user_id": order_event["user_id"],
 
         "payload": {
-            "amount": order_event["payload"]["order_total"],
+            "amount": order_event["order_total"],
             "currency": "INR",
             "payment_method": random.choice(["UPI", "CARD", "NET_BANKING"]),
             "payment_status": "SUCCESS" if success else "FAILED"

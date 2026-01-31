@@ -32,7 +32,7 @@ last_flush = time.time()
 print("🚀 User Consumer started")
 
 while True:
-    msgs = consumer.consume(100)
+    msgs = consumer.consume()
     for msg in msgs:
         if msg is None or msg.error():
             continue
